@@ -1,0 +1,12 @@
+.carbon-fiber-pattern {
+  background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+  mix-blend-mode: multiply;
+  opacity: 0.4;
+}
+
+/* Dark Carbon Fiber for use on dark backgrounds to add texture */
+.carbon-fiber-pattern-dark {
+  background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+  mix-blend-mode: overlay;
+  opacity: 0.25;
+}
